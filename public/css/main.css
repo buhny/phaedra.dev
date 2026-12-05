@@ -13,7 +13,7 @@
 
 html {
 	color: #2e334a;
-	font-family: 'Muli', sans-serif;
+	font-family: 'Mulish', sans-serif;
 	font-size: 1em;
 	line-height: 1.6;
 }
@@ -125,7 +125,7 @@ h2 {
 	line-height: 1.2;
 }
 .text--standard {
-	font-family: 'Muli', sans-serif;
+	font-family: 'Mulish', sans-serif;
 }
 img {
 	width: 100%;
@@ -183,8 +183,6 @@ header {
 		'bottom'
 		'.';
 	place-items: stretch;
-	/* grid-column: span 2; */
-	/* background-color: pink; */
 }
 .profile__pic {
 	grid-area: top;
@@ -193,7 +191,8 @@ header {
 	align-self: center;
 	grid-area: middle;
 }
-.profile__name h1 {
+.profile__name h1,
+.profile__name h2 {
 	margin: 0;
 }
 .profile__bio {
@@ -201,6 +200,31 @@ header {
 }
 .profile__bio p {
 	margin-top: 0;
+}
+
+.skill-group {
+    margin-bottom: 24px;
+}
+
+.skill-group h3 {
+    margin-bottom: 8px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tag, .tech-tag {
+    background-color: rgba(46, 51, 74, 0.15);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+.tech-tag {
+	padding: 4px 8px;
 }
 
 .contact-links li,
@@ -244,10 +268,25 @@ header {
 .project h1 {
 	font-size: 2em;
 	line-height: 1.2;
-	margin-bottom: 14px;
+	margin-bottom: 0;
 }
 .project h2 {
-	margin-top: 0;
+	margin-top: 16px;
+}
+.project h3 {
+	font-size: 1em;
+	line-height: 1;
+	margin: 0;
+	opacity: 75%;
+}
+.project .tech-stack {
+    display: block;
+    padding-left: 0;
+    list-style-type: none;
+}
+.project .tech-tag {
+	background-color: rgba(241,102,53,0.15);
+	display: inline-block;
 }
 .project__footer {
 	align-self: center;
@@ -447,7 +486,10 @@ header {
 	}
 	.project h1 {
 		line-height: 1;
-		margin: -4px 0 24px;
+		margin: -4px 0 0;
+	}
+	.project h3 {
+		margin-top: 8px;
 	}
 	.project__footer {
 		grid-area: proj-foot;
@@ -483,7 +525,7 @@ header {
 }
 
 /* ==========================================================================
-   Helper classes
+	Helper classes
    ========================================================================== */
 
 /*

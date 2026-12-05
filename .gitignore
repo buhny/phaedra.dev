@@ -1,2 +1,5 @@
-img
-resume
+.DS_Store
+# Resume PDFs are added by hand only after checking them for a phone number
+public/resume/*_OLD*.pdf
+# Unused large export of the Open Graph image
+public/img/phaedra_riley_OG.png
