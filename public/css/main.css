@@ -228,21 +228,17 @@ header {
     margin-bottom: 8px;
 }
 
-.skill-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.skill-tag, .tech-tag {
-    background-color: rgba(46, 51, 74, 0.15);
-    padding: 8px 16px;
-    border-radius: 20px;
-    font-size: 0.85rem;
-}
-
+/* Skills and tech: plain text with dot separators */
+.skill-tag,
 .tech-tag {
-	padding: 4px 8px;
+	white-space: nowrap;
+}
+.skill-tag:not(:last-child)::after,
+.tech-tag:not(:last-child)::after {
+	content: "\00B7";
+	content: "\00B7" / "";
+	margin: 0 0.6em;
+	color: #c9471b;
 }
 
 .contact-links li,
@@ -303,13 +299,19 @@ header {
 	line-height: 1;
 	margin: 0;
 }
-.certification {
+.certifications {
+	list-style: none;
 	margin: 0;
+	padding: 0;
+}
+.certifications li + li {
+	margin-top: 8px;
 }
 
 /* Crow Clock: two phone screenshots side by side */
 .project__screens {
 	display: flex;
+	flex-wrap: wrap;
 	gap: 16px;
 	justify-content: center;
 	padding: 16px;
@@ -317,9 +319,17 @@ header {
 .project__screens img {
 	border: 1px solid rgba(46, 51, 74, 0.2);
 	border-radius: 16px;
+	box-sizing: border-box;
 	height: auto;
 	max-width: 280px;
 	width: calc(50% - 8px);
+}
+/* The Duo image draws its own rounded screens and border. */
+.project__screens img.project__screens-wide {
+	border: none;
+	border-radius: 0;
+	max-width: 576px;
+	width: 100%;
 }
 .app-store-badge,
 .app-store-badge:hover {
@@ -338,8 +348,12 @@ header {
     list-style-type: none;
 }
 .project .tech-tag {
-	background-color: rgba(241,102,53,0.15);
-	display: inline-block;
+	color: #c9471b;
+	display: inline;
+	font-size: 0.86em;
+}
+.project .tech-tag:not(:last-child)::after {
+	color: rgba(46, 51, 74, 0.5);
 }
 .project__footer {
 	align-self: center;
