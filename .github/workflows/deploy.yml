@@ -1,0 +1,74 @@
+# Publishes public/ to dev.phaedra.dev (dev branch) or phaedra.dev (main branch).
+name: Deploy
+
+on:
+  push:
+    branches: [dev, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref_name == 'dev' || github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Keep the preview out of search results
+      - name: Block search engines on dev
+        if: github.ref_name == 'dev'
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
+
+      - name: Load deploy key
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          SSH_KEY_PASSWORD: ${{ secrets.DEPLOY_SSH_KEY_PASSWORD }}
+          KNOWN_HOSTS: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          eval "$(ssh-agent -s)"
+          echo "SSH_AUTH_SOCK=$SSH_AUTH_SOCK" >> "$GITHUB_ENV"
+          echo "SSH_AGENT_PID=$SSH_AGENT_PID" >> "$GITHUB_ENV"
+          cat > "$RUNNER_TEMP/askpass.sh" <<'EOF'
+          #!/bin/sh
+          printf '%s\n' "$SSH_KEY_PASSWORD"
+          EOF
+          chmod 700 "$RUNNER_TEMP/askpass.sh"
+          printf '%s\n' "$SSH_KEY" | SSH_ASKPASS="$RUNNER_TEMP/askpass.sh" SSH_ASKPASS_REQUIRE=force DISPLAY=none ssh-add -
+          rm "$RUNNER_TEMP/askpass.sh"
+
+      # Uploads only when DEPLOY_LIVE_DEV or DEPLOY_LIVE_MAIN is "true", otherwise lists what would change
+      - name: Upload site
+        env:
+          DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+          DEPLOY_PORT: ${{ vars.DEPLOY_PORT }}
+          DEPLOY_USER: ${{ vars.DEPLOY_USER }}
+          LIVE_DEV: ${{ vars.DEPLOY_LIVE_DEV }}
+          LIVE_MAIN: ${{ vars.DEPLOY_LIVE_MAIN }}
+        run: |
+          if [ "$GITHUB_REF_NAME" = main ]; then
+            target_dir=public_html/
+            live="$LIVE_MAIN"
+          else
+            target_dir=dev.phaedra.dev/
+            live="$LIVE_DEV"
+          fi
+          dry_run_flag=--dry-run
+          if [ "$live" = true ]; then dry_run_flag=; fi
+          echo "Target: $target_dir  Mode: ${dry_run_flag:-live upload}"
+          rsync -rlpcz --itemize-changes --chmod=D755,F644 $dry_run_flag \
+            --exclude='.htaccess' --exclude='.well-known' --exclude='.DS_Store' \
+            -e "ssh -p $DEPLOY_PORT -o StrictHostKeyChecking=yes -o BatchMode=yes" \
+            public/ "$DEPLOY_USER@$DEPLOY_HOST:$target_dir"
+
+      - name: Stop key agent
+        if: always()
+        run: ssh-agent -k || true
