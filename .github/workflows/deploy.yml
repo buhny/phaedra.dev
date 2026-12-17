@@ -64,7 +64,7 @@ jobs:
           dry_run_flag=--dry-run
           if [ "$live" = true ]; then dry_run_flag=; fi
           echo "Target: $target_dir  Mode: ${dry_run_flag:-live upload}"
-          rsync -rlpcz --itemize-changes --chmod=D755,F644 $dry_run_flag \
+          rsync -rlcz --itemize-changes $dry_run_flag \
             --exclude='.htaccess' --exclude='.well-known' --exclude='.DS_Store' \
             -e "ssh -p $DEPLOY_PORT -o StrictHostKeyChecking=yes -o BatchMode=yes" \
             public/ "$DEPLOY_USER@$DEPLOY_HOST:$target_dir"
