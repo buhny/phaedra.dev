@@ -4,10 +4,10 @@
 <head>
   <meta charset="utf-8">
   <title>Phaedra Riley | Frontend Engineer</title>
-  <meta name="description" content="I'm a UI-focused engineer with 15+ years creating responsive, accessible, user-centered digital experiences.">
+  <meta name="description" content="Frontend engineer with 15+ years building for the web, including over 5 years in React and React Native. Creator of Crow Clock.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <link rel="manifest" href="site.webmanifest">
+  <link rel="manifest" href="/site.webmanifest" crossorigin="use-credentials">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -19,13 +19,13 @@
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="css/normalize.css">
-  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/main.css?v=2026-12-17">
 
   <!-- Facebook Meta Tags -->
   <meta property="og:url" content="https://phaedra.dev/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Phaedra Riley | Frontend Engineer">
-  <meta property="og:description" content="I'm a UI-focused engineer with 15+ years creating responsive, accessible, user-centered digital experiences.">
+  <meta property="og:description" content="Frontend engineer with 15+ years building for the web, including over 5 years in React and React Native. Creator of Crow Clock.">
   <meta property="og:image" content="https://phaedra.dev/img/phaedra_riley_OG.jpg">
   <meta property="og:image:secure_url" content="https://phaedra.dev/img/phaedra_riley_OG.jpg">
 
@@ -34,7 +34,7 @@
   <meta property="twitter:domain" content="phaedra.dev">
   <meta property="twitter:url" content="https://phaedra.dev/">
   <meta name="twitter:title" content="Phaedra Riley | Frontend Engineer">
-  <meta name="twitter:description" content="I'm a UI-focused engineer with 15+ years creating responsive, accessible, user-centered digital experiences.">
+  <meta name="twitter:description" content="Frontend engineer with 15+ years building for the web, including over 5 years in React and React Native. Creator of Crow Clock.">
   <meta name="twitter:image" content="https://phaedra.dev/img/phaedra_riley_OG.jpg">
   <meta name="twitter:image:secure_url" content="https://phaedra.dev/img/phaedra_riley_OG.jpg">
 
@@ -61,16 +61,18 @@
     <header id="header">
       <div class="profile__pic">
         <picture>
-          <img src="img/matchymatchy.jpg" alt="Phaedra & her dog, Effie, wearing matching hoodies.">
+          <img src="img/matchymatchy.jpg" alt="Phaedra & her dog, Effie, wearing matching hoodies." width="960" height="960">
         </picture>
       </div>
       <div class="profile__name side-gutters--standard">
         <h1>Phaedra Riley</h1>
-        <h2>Frontend Engineer</h2>
+        <p class="profile__title text--heading">Frontend Engineer</p>
       </div>
       <div class="profile__bio side-gutters--standard">
-        <p>UI-focused engineer with 15+ years creating responsive, accessible, user-centered digital experiences. Most recently spent 5 years as Lead Interface Engineer at Kinship, building a cross-platform mobile & web app in React and React Native that launched to users on iOS, Android, and web. After acquisition by Copia Wealth Studios, I transitioned to working on their wealth management platform, exploring GraphQL, TypeScript, Elixir, and AI integrations including LLM-powered chat features.</p>
-        <p>I enjoy walking my dog, karaoke, book club, video games, and exploring Portland. She/her.</p>
+        <p>Frontend engineer with 15+ years building for the web, including 5+ years in React and React Native. I turn design and product ideas into accessible, production-grade experiences, and I like working directly with founders and product leads.</p>
+        <p>I recently designed, built, and released <a href="#crow-clock">Crow Clock</a>, an app for reminders that follow the sun. It's out on iPhone, and in testing on Android. Before that, I spent 5 years as Lead Interface Engineer at Kinship, shipping its React Native and React app to iOS, Android, and the web.</p>
+        <p>After Copia Wealth Studios acquired Kinship, I was the frontend developer on a 3-person team prototyping a plug-and-play platform for external developers, built in React, TypeScript, and Elixir. That prototype subsequently supported Copia's first AI-powered chat feature, where I styled the chat's frontend.</p>
+        <p>I enjoy dogs, karaoke, book club, games, light birding, and exploring Portland. She/her.</p>
 
         <section class="skills">
           <div class="container">
@@ -81,20 +83,23 @@
                 <div class="skill-tags">
                     <span class="skill-tag">React</span>
                     <span class="skill-tag">React Native</span>
-                    <span class="skill-tag">Redux</span>
-                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Expo</span>
                     <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Redux</span>
                     <span class="skill-tag">HTML5</span>
                     <span class="skill-tag">CSS3</span>
                     <span class="skill-tag">Sass</span>
-                    <span class="skill-tag">Tailwind</span>
-                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">Responsive Design</span>
                 </div>
             </div>
             
             <div class="skill-group">
                 <h3>Regularly Use</h3>
                 <div class="skill-tags">
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">Claude Code</span>
                     <span class="skill-tag">Figma</span>
                     <span class="skill-tag">Component Libraries</span>
                     <span class="skill-tag">Design Systems</span>
@@ -102,6 +107,7 @@
                     <span class="skill-tag">Cross-Platform Development</span>
                     <span class="skill-tag">Agile</span>
                     <span class="skill-tag">CI/CD</span>
+                    <span class="skill-tag">Three.js</span>
                 </div>
             </div>
             
@@ -112,7 +118,19 @@
                 <span class="skill-tag">AI/LLM Integration</span>
                 <span class="skill-tag">Elixir</span>
                 <span class="skill-tag">Jest</span>
+                <span class="skill-tag">Procreate</span>
+                <span class="skill-tag">Affinity</span>
+                <span class="skill-tag">Accessibility</span>
               </div>
+            </div>
+
+            <div class="skill-group">
+              <h3>Certifications</h3>
+              <ul class="certifications">
+                <li><a href="https://academy.claude.com/verify/6b9d06a92914fb95b390780c6745c950" target="_blank" rel="noopener">Claude Code 101 (Claude Academy)</a>, Anthropic, Nov 2026</li>
+                <li><a href="https://www.coursera.org/account/accomplishments/verify/FJ15W23DUEVK" target="_blank" rel="noopener">AI for App Deployment</a>, Google, Sep 2026</li>
+                <li><a href="https://www.coursera.org/account/accomplishments/specialization/5PBJQPMQ0MLL" target="_blank" rel="noopener">Google AI Professional Certificate</a>, Google, Aug 2026</li>
+              </ul>
             </div>
           </div>
         </section>
@@ -124,10 +142,10 @@
               </address>
             </li>
             <li><a href="resume/Phaedra-Riley-Resume.pdf" title="Resume" aria-label="View Resume"><i class="fas fa-file"></i></a></li>
-            <li><a href="https://www.linkedin.com/in/phaedrariley/" title="LinkedIn" aria-label="Phaedra's LinkedIn Profile" target="_blank"><i
+            <li><a href="https://www.linkedin.com/in/phaedrariley/" title="LinkedIn" aria-label="Phaedra's LinkedIn Profile" target="_blank" rel="noopener"><i
                   class="fab fa-linkedin-in"></i></a></li>
-            <li><a href="https://github.com/buhny" title="Github" aria-label="Phaedra's Github" target="_blank"><i class="fab fa-github"></i></a></li>
-            <li><a href="https://gitlab.com/phaedra" title="Gitlab" aria-label="Phaedra's Gitlab" target="_blank"><i class="fab fa-gitlab"></i></a>
+            <li><a href="https://github.com/buhny" title="Github" aria-label="Phaedra's Github" target="_blank" rel="noopener"><i class="fab fa-github"></i></a></li>
+            <li><a href="https://gitlab.com/phaedra" title="Gitlab" aria-label="Phaedra's Gitlab" target="_blank" rel="noopener"><i class="fab fa-gitlab"></i></a>
             </li>
           </ul>
         </nav>
@@ -136,17 +154,69 @@
 
     <main id="main">
       <h2 class="projects__header side-gutters--standard">Featured Work</h2>
+      <article id="crow-clock" class="project">
+        <div class="project__screens">
+          <img src="img/crowclock-welcome-lg.jpg"
+            srcset="img/crowclock-welcome-sm.jpg 360w, img/crowclock-welcome-md.jpg 480w, img/crowclock-welcome-lg.jpg 640w"
+            sizes="(max-width: 767px) 45vw, (max-width: 1199px) 30vw, 22vw" width="640" height="1391"
+            alt="Crow Clock's welcome screen in light mode, with the crow alarm clock logo and the intro: I'm a clock that follows the sun. Buttons to set your location or look around first.">
+          <img src="img/crowclock-dark-lg.jpg"
+            srcset="img/crowclock-dark-sm.jpg 360w, img/crowclock-dark-md.jpg 480w, img/crowclock-dark-lg.jpg 640w"
+            sizes="(max-width: 767px) 45vw, (max-width: 1199px) 30vw, 22vw" width="640" height="1391"
+            alt="Crow Clock's main screen in dark mode: a dotted arc of the sun's path over Portland, sunrise and sunset times, and reminders to feed squirrels and take a crow walk an hour before sunset.">
+          <img class="project__screens-wide" src="img/crowclock-duo-lg.jpg"
+            srcset="img/crowclock-duo-sm.jpg 640w, img/crowclock-duo-md.jpg 960w, img/crowclock-duo-lg.jpg 1280w"
+            sizes="(max-width: 767px) 92vw, (max-width: 1199px) 62vw, 46vw" width="1280" height="895" loading="lazy"
+            alt="Crow Clock on iPhone Duo. Open, the main screen spreads across the wide display, with the sun's path beside the reminder list. Closed, the outer screen shows the flight path, a chart of when each reminder falls across the year, with its earliest and latest times.">
+        </div>
+        <div class="project__desc side-gutters--standard">
+          <h3 class="project__title">Crow Clock</h3>
+          <p class="project-role">Designer and developer • 2026</p>
+          <p class="project__tagline text--heading">Stay in sync with the sun</p>
+          <p class="project-description">
+            Crow Clock sends reminders that stay in sync with sunrise and sunset, keeping you connected to nature. I designed, built, and released it, from the first idea and logo to the App Store.
+          </p>
+          <ul class="project-highlights">
+            <li>Built in React Native, Expo, and TypeScript, with sun times calculated on the device</li>
+            <li>Planned notification scheduling around iOS's limit of 64 pending notifications and unreliable background refresh</li>
+            <li>Designed light and dark themes, with automated tests that check text contrast against WCAG AA</li>
+            <li>Adapted layouts for iPhone and iPhone Duo, and ran a TestFlight beta before release</li>
+            <li>In development for Android, now in a closed test on Google Play</li>
+            <li>Built with Claude Code. I led product and design, wrote the copy, and created the artwork</li>
+          </ul>
+          <ul class="tech-stack">
+            <li class="tech-tag">React Native</li>
+            <li class="tech-tag">Expo</li>
+            <li class="tech-tag">TypeScript</li>
+            <li class="tech-tag">Jest</li>
+            <li class="tech-tag">iOS</li>
+            <li class="tech-tag">Android</li>
+            <li class="tech-tag">EAS Update</li>
+            <li class="tech-tag">Claude Code</li>
+          </ul>
+          <a class="app-store-badge" href="https://apps.apple.com/app/id6836024923" target="_blank" rel="noopener">
+            <img src="img/app-store-badge-black.svg" width="120" height="40" alt="Download Crow Clock on the App Store">
+          </a>
+        </div>
+        <footer class="project__footer side-gutters--standard">
+          <ul class="list--style-none">
+            <li><a href="https://crowclock.com/" target="_blank" rel="noopener">CrowClock.com</a></li>
+            <li>Launched December 2026</li>
+          </ul>
+        </footer>
+      </article>
+
       <article id="kinship" class="project">
         <picture>
-          <source media="(max-width: 767px)" srcset="img/kinship_focus_mockups.png">
-          <source media="(max-width: 1199px)" srcset="img/kinship_focus_lg.png">
-          <source media="(min-width: 1200px)" srcset="img/kinship_focus_lg.png">
-          <img src="img/kinship_focus_lg.png" alt="Kinship React Native app showing focus screen grabs in iOS">
+          <source media="(max-width: 767px)" srcset="img/kinship_focus_mockups.png" width="1280" height="850">
+          <source media="(max-width: 1199px)" srcset="img/kinship_focus_lg.png" width="1920" height="1450">
+          <source media="(min-width: 1200px)" srcset="img/kinship_focus_lg.png" width="1920" height="1450">
+          <img src="img/kinship_focus_lg.png" alt="Kinship React Native app showing focus screen grabs in iOS" width="1920" height="1450">
         </picture>
         <div class="project__desc side-gutters--standard">
-          <h1>Kinship</h1>
-          <h3 class="project-role">Lead Interface Engineer • 2019-2024</h3>
-          <h2>Cross-platform relationship management app</h2>
+          <h3 class="project__title">Kinship</h3>
+          <p class="project-role">Lead Interface Engineer • 2019-2024</p>
+          <p class="project__tagline text--heading">Cross-platform relationship management app</p>
           <p class="project-description">
               Developed and maintained the frontend for Kinship, a mobile-first app and web platform built in React Native and React that helps users maintain connections with personal and professional contacts. Worked to ship features, refine UX, and polish the product from early beta through acquisition by connecting to backend APIs and native device features.
           </p>
@@ -168,52 +238,23 @@
         </div>
         <footer class="project__footer side-gutters--standard">
           <ul class="list--style-none">
-            <li><a href="https://www.heykinship.com/" target="_blank">HeyKinship.com</a></li>
-            <li><a href="https://www.linkedin.com/company/kinship-systems/" target="_blank">Kinship Systems</a></li>
+            <li><a href="https://web.archive.org/web/20240821182213/https://www.heykinship.com/" target="_blank" rel="noopener">Wayback HeyKinship.com</a></li>
+            <li><a href="https://www.linkedin.com/company/kinship-systems/" target="_blank" rel="noopener">Kinship Systems</a></li>
             <li>Launched 2020, Acquired 2024</li>
           </ul>
         </footer>
       </article>
 
-      <article id="pods" class="project">
-        <picture>
-          <source media="(max-width: 767px)" srcset="img/pods-sm.jpg">
-          <source media="(max-width: 1199px)" srcset="img/pods-md.jpg">
-          <source media="(min-width: 1200px)" srcset="img/pods-lg.jpg">
-          <img src="img/pods-lg.jpg" alt="Pods.com website" loading="lazy">
-        </picture>
-        <div class="project__desc side-gutters--standard">
-          <h1>PODS</h1>
-          <h2>Redesign and replatform of Pods.com</h2>
-          <p>Tech director and lead developer for agency's strategy, design and front-end engagement to modernize the
-            Pods.com website design and stack.</p>
-          <ul>
-            <li>Wrote responsive, light-weight, dynamic components in HTML5, CSS3/Sass, JS ES6, and Razor within a
-              Bootstrap 4 grid</li>
-            <li>Collaborated closely with back-end partner to build robust Sitecore components in organized sprint
-              cycles</li>
-            <li>Enforced front-end standards through Gitlab pull request approval process</li>
-          </ul>
-        </div>
-        <footer class="project__footer side-gutters--standard">
-          <ul class="list--style-none">
-            <li><a href="https://www.pods.com/" target="_blank">Pods.com</a></li>
-            <li><a href="https://web.archive.org/web/20181015043736/https://www.pods.com/" target="_blank">Wayback
-                Pods.com</a></li>
-            <li>Launched Nov 2018</li>
-          </ul>
-        </footer>
-      </article>
       <article id="lista" class="project">
         <picture>
-          <source media="(max-width: 767px)" srcset="img/lista-sm.jpg">
-          <source media="(max-width: 1199px)" srcset="img/lista-md.jpg">
-          <source media="(min-width: 1200px)" srcset="img/lista-lg.jpg">
-          <img src="img/lista-lg.jpg" alt="Lista Configurator screenshot" loading="lazy">
+          <source media="(max-width: 767px)" srcset="img/lista-sm.jpg" width="1280" height="850">
+          <source media="(max-width: 1199px)" srcset="img/lista-md.jpg" width="1920" height="1440">
+          <source media="(min-width: 1200px)" srcset="img/lista-lg.jpg" width="1920" height="1280">
+          <img src="img/lista-lg.jpg" alt="Lista Configurator screenshot" loading="lazy" width="1920" height="1280">
         </picture>
         <div class="project__desc side-gutters--standard">
-          <h1>LISTA Configurator</h1>
-          <h2>3D cabinet customization web app</h2>
+          <h3 class="project__title">LISTA Configurator</h3>
+          <p class="project__tagline text--heading">3D cabinet customization web app</p>
           <p>A 3D tool cabinet customizer for Stanley Black &amp; Decker Storage Solutions' Lista&reg; brand. Built with
             a React framework UI updating a three.js 3D cabinet rendering, the user can choose from a multitude of
             options and see their selections reflected immediately. Users can save cabinet configurations, see multiple
@@ -228,25 +269,58 @@
         </div>
         <footer class="project__footer side-gutters--standard">
           <ul class="list--style-none">
-            <li><a href="https://www.storageconfiguration.com" target="_blank">StorageConfiguration.com</a></li>
+            <li><a href="https://build.listacabinets.com/" target="_blank" rel="noopener">Lista Cabinet Builder today</a></li>
             <li><a
                 href="https://www.prnewswire.com/news-releases/lista-launches-virtual-online-configurator-for-industrial-storage-solutions-300555502.html"
-                target="_blank">Press Release</a></li>
+                target="_blank" rel="noopener">Press Release</a></li>
+            <li><a
+                href="https://www.newequipment.com/product-directory/material-handling-packaging/product/55117340/26471-storage-solutions-online-lista-configurator"
+                target="_blank" rel="noopener">New Equipment Digest coverage</a></li>
             <li>Launched Nov 2017</li>
+          </ul>
+        </footer>
+      </article>
+
+      <article id="pods" class="project">
+        <picture>
+          <source media="(max-width: 767px)" srcset="img/pods-sm.jpg" width="1280" height="850">
+          <source media="(max-width: 1199px)" srcset="img/pods-md.jpg" width="1920" height="1281">
+          <source media="(min-width: 1200px)" srcset="img/pods-lg.jpg" width="1920" height="1279">
+          <img src="img/pods-lg.jpg" alt="Pods.com website" loading="lazy" width="1920" height="1279">
+        </picture>
+        <div class="project__desc side-gutters--standard">
+          <h3 class="project__title">PODS</h3>
+          <p class="project__tagline text--heading">Redesign and replatform of Pods.com</p>
+          <p>Tech director and lead developer for agency's strategy, design and front-end engagement to modernize the
+            Pods.com website design and stack.</p>
+          <ul>
+            <li>Wrote responsive, light-weight, dynamic components in HTML5, CSS3/Sass, JS ES6, and Razor within a
+              Bootstrap 4 grid</li>
+            <li>Collaborated closely with back-end partner to build robust Sitecore components in organized sprint
+              cycles</li>
+            <li>Enforced front-end standards through Gitlab pull request approval process</li>
+          </ul>
+        </div>
+        <footer class="project__footer side-gutters--standard">
+          <ul class="list--style-none">
+            <li><a href="https://www.pods.com/" target="_blank" rel="noopener">Pods.com today</a></li>
+            <li><a href="https://web.archive.org/web/20181015043736/https://www.pods.com/" target="_blank" rel="noopener">Wayback
+                Pods.com</a></li>
+            <li>Launched Nov 2018</li>
           </ul>
         </footer>
       </article>
 
       <article id="bmw" class="project">
         <picture>
-          <source media="(max-width: 767px)" srcset="img/bmw-sm.jpg">
-          <source media="(max-width: 1199px)" srcset="img/bmw-md.jpg">
-          <source media="(min-width: 1200px)" srcset="img/bmw-lg.jpg">
-          <img src="img/bmw-lg.jpg" alt="BMW Inventory website" loading="lazy">
+          <source media="(max-width: 767px)" srcset="img/bmw-sm.jpg" width="1280" height="850">
+          <source media="(max-width: 1199px)" srcset="img/bmw-md.jpg" width="1920" height="1280">
+          <source media="(min-width: 1200px)" srcset="img/bmw-lg.jpg" width="1920" height="1264">
+          <img src="img/bmw-lg.jpg" alt="BMW Inventory website" loading="lazy" width="1920" height="1264">
         </picture>
         <div class="project__desc side-gutters--standard">
-          <h1>BMW Inventory</h1>
-          <h2>SPA to search and filter new vehicle inventory</h2>
+          <h3 class="project__title">BMW Inventory</h3>
+          <p class="project__tagline text--heading">SPA to search and filter new vehicle inventory</p>
           <p>Primary developer on the first web-based new vehicle inventory service for BMW North America. Users can
             search for vehicles, filter results, and view vehicle details.</p>
           <ul>
@@ -258,7 +332,7 @@
         </div>
         <footer class="project__footer side-gutters--standard">
           <ul class="list--style-none">
-            <li><a href="https://www.bmwusa.com/inventory.html" target="_blank">BMW USA Inventory</a></li>
+            <li><a href="https://www.bmwusa.com/inventory.html" target="_blank" rel="noopener">BMW USA Inventory</a></li>
             <li>Delivered March 2017</li>
           </ul>
         </footer>
@@ -266,14 +340,14 @@
 
       <article id="hersheys" class="project">
         <picture>
-          <source media="(max-width: 767px)" srcset="img/hersheys-sm.jpg">
-          <source media="(max-width: 1199px)" srcset="img/hersheys-md.jpg">
-          <source media="(min-width: 1200px)" srcset="img/hersheys-lg.jpg">
-          <img src="img/hersheys-lg.jpg" alt="Hershey's website" loading="lazy">
+          <source media="(max-width: 767px)" srcset="img/hersheys-sm.jpg" width="1280" height="850">
+          <source media="(max-width: 1199px)" srcset="img/hersheys-md.jpg" width="1920" height="1440">
+          <source media="(min-width: 1200px)" srcset="img/hersheys-lg.jpg" width="1920" height="1373">
+          <img src="img/hersheys-lg.jpg" alt="Hershey's website" loading="lazy" width="1920" height="1373">
         </picture>
         <div class="project__desc side-gutters--standard">
-          <h1>Hershey's Redesign</h1>
-          <h2>White label component library for use across Hershey's websites</h2>
+          <h3 class="project__title">Hershey's Redesign</h3>
+          <p class="project__tagline text--heading">White label component library for use across Hershey's websites</p>
           <p>A new design system for the Hershey's brands network that delivers consistency for both global elements and
             customizable, re-usable components to fit different brands' needs.</p>
           <ul>
@@ -285,8 +359,9 @@
         </div>
         <footer class="project__footer side-gutters--standard">
           <ul class="list--style-none">
-            <li><a href="https://www.hersheys.com" target="_blank">Hershey's</a></li>
-            <li><a href="https://www.hersheys.com/reeses/" target="_blank">Reese's</a></li>
+            <li><a href="https://www.hersheyland.com/" target="_blank" rel="noopener">Hersheyland.com</a></li>
+            <li><a href="https://www.hersheyland.com/reeses" target="_blank" rel="noopener">Reese's</a></li>
+            <li><a href="https://web.archive.org/web/20160728171645/https://www.hersheys.com/en_us/home.html" target="_blank" rel="noopener">Wayback Hershey's (2016)</a></li>
             <li>Launched July 2016</li>
           </ul>
         </footer>
@@ -300,8 +375,8 @@
               allow="autoplay; fullscreen" allowfullscreen></iframe></div>
         </div>
         <div class="project__desc side-gutters--standard">
-          <h1>Windstream CX&nbsp;Tool</h1>
-          <h2>Animated, interactive, customer experience tool for internal training</h2>
+          <h3 class="project__title">Windstream CX&nbsp;Tool</h3>
+          <p class="project__tagline text--heading">Animated, interactive, customer experience tool for internal training</p>
           <p>Windstream asked for a training tool to help their customer experience reps better understand where
             customers were on their journeys, and where they should go next.</p>
           <ul>
@@ -312,7 +387,7 @@
         </div>
         <footer class="project__footer side-gutters--standard">
           <ul class="list--style-none">
-            <li><a href="http://www.andreasbaumert.com/windstream-cx-tool" target="_blank">Video via Andreas Baumert</a>
+            <li><a href="http://www.andreasbaumert.com/windstream-cx-tool" target="_blank" rel="noopener">Video via Andreas Baumert</a>
             </li>
             <li>Presented April 2016</li>
           </ul>
@@ -321,14 +396,14 @@
 
       <article id="bananarepublic" class="project">
         <picture>
-          <source media="(max-width: 767px)" srcset="img/bananarepublic-sm.jpg">
-          <source media="(max-width: 1199px)" srcset="img/bananarepublic-md.jpg">
-          <source media="(min-width: 1200px)" srcset="img/bananarepublic-lg.jpg">
-          <img src="img/bananarepublic-lg.jpg" alt="Banana Republic : True BR : Kuwait website" loading="lazy">
+          <source media="(max-width: 767px)" srcset="img/bananarepublic-sm.jpg" width="1280" height="850">
+          <source media="(max-width: 1199px)" srcset="img/bananarepublic-md.jpg" width="1920" height="1279">
+          <source media="(min-width: 1200px)" srcset="img/bananarepublic-lg.jpg" width="1920" height="1401">
+          <img src="img/bananarepublic-lg.jpg" alt="Banana Republic : True BR : Kuwait website" loading="lazy" width="1920" height="1401">
         </picture>
         <div class="project__desc side-gutters--standard">
-          <h1>Banana Republic : True&nbsp;BR</h1>
-          <h2>Replatformed individual static sites into an internationalized multisite</h2>
+          <h3 class="project__title">Banana Republic : True&nbsp;BR</h3>
+          <p class="project__tagline text--heading">Replatformed individual static sites into an internationalized multisite</p>
           <p>Under a tight deadline, migrated the True BR international static sites to a single platform: an
             internationalized Wordpress multisite.</p>
           <ul>
@@ -341,9 +416,9 @@
         </div>
         <footer class="project__footer side-gutters--standard">
           <ul class="list--style-none">
-            <li><a href="https://bananarepublic.com.kw/" target="_blank">True BR : Kuwait</a></li>
+            <li><a href="https://bananarepublic.com.kw/" target="_blank" rel="noopener">True BR : Kuwait</a></li>
             <li><a href="https://web.archive.org/web/20150914035246/http://bananarepublic.com.kw/ar/"
-                target="_blank">Wayback True BR : Kuwait (Arabic)</a></li>
+                target="_blank" rel="noopener">Wayback True BR : Kuwait (Arabic)</a></li>
             <li>Launched March 2015</li>
           </ul>
         </footer>
@@ -355,7 +430,7 @@
         <a class="top-link" href="#site-top" aria-label="Back to top"><i class="top-link__icon fas fa-sort-up"></i><span
             class="top-link__text">top</span></a>
       </div>
-      <p>&copy; 2025 Phaedra Riley</p>
+      <p>&copy; 2026 Phaedra Riley</p>
     </footer>
   </div>
 
